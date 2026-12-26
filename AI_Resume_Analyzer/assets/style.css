@@ -1,0 +1,266 @@
+
+/* -------- GLOBAL -------- */
+.stApp {
+    background: #F8F7FC;
+    color: #28243A;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1450px;
+}
+
+h1, h2, h3 {
+    color: #30234F;
+}
+
+p, label, span {
+    color: inherit;
+}
+
+/* -------- SIDEBAR -------- */
+section[data-testid="stSidebar"] {
+    background: #FFFFFF;
+    border-right: 1px solid #E9E3F3;
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 2rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0 20px;
+}
+
+.brand-icon {
+    background: linear-gradient(135deg, #8B5CF6, #6435C7);
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+    border-radius: 13px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand h2 {
+    margin: 0;
+    font-size: 23px;
+    color: #5935A6;
+}
+
+.brand p {
+    margin: 0;
+    font-size: 11px;
+    color: #8A829B;
+}
+
+.sidebar-note {
+    background: #F5F0FF;
+    padding: 16px;
+    border-radius: 13px;
+    border: 1px solid #E9DFFF;
+    margin-top: 20px;
+}
+
+.sidebar-note h4 {
+    color: #653BB2;
+    margin: 0 0 8px;
+}
+
+.sidebar-note p {
+    color: #746A85;
+    font-size: 13px;
+}
+
+/* -------- NAVIGATION -------- */
+section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    background: transparent;
+    border-radius: 9px;
+    padding: 9px;
+}
+
+section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background: #F3EDFF;
+}
+
+/* -------- PAGE HEADINGS -------- */
+.page-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #30234F;
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    color: #898198;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+/* -------- HERO -------- */
+.hero {
+    background: linear-gradient(120deg, #6338B5, #9871EA);
+    color: white;
+    padding: 38px;
+    border-radius: 22px;
+    margin: 20px 0 30px;
+    box-shadow: 0 10px 30px rgba(99, 56, 181, 0.15);
+}
+
+.hero h1 {
+    color: white;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.hero p {
+    color: #F0E9FF;
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #E9DCFF;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* -------- CARDS -------- */
+.feature-card,
+.section-card,
+.tech-card {
+    background: white;
+    border: 1px solid #EAE4F4;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.feature-card {
+    min-height: 150px;
+    box-shadow: 0 4px 15px rgba(57, 37, 92, 0.04);
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    color: #898198;
+}
+
+.feature-number {
+    background: #F0E9FF;
+    color: #7545CA;
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+/* -------- METRICS -------- */
+div[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #EAE4F4;
+    border-radius: 15px;
+    padding: 18px;
+    box-shadow: 0 4px 14px rgba(57, 37, 92, 0.04);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #837A92;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #6039AD;
+    font-weight: 800;
+}
+
+/* -------- BUTTONS -------- */
+.stButton > button {
+    background: #7547CC;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.stButton > button:hover {
+    background: #5933A5;
+    color: white;
+    border: none;
+}
+
+/* -------- INPUTS -------- */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"],
+.stTextArea textarea {
+    border-radius: 9px;
+}
+
+[data-testid="stFileUploader"] {
+    background: #FFFFFF;
+    border: 2px dashed #B99BEF;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* -------- SKILLS -------- */
+.skill-chip {
+    background: #F1EAFF;
+    border: 1px solid #E2D5FF;
+    color: #6239B2;
+    padding: 10px 13px;
+    border-radius: 9px;
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.matched-skill {
+    background: #F0FAF3;
+    color: #287A49;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 7px 0;
+}
+
+.missing-skill {
+    background: #FFF5F1;
+    color: #BA5C3C;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 7px 0;
+}
+
+/* -------- FEEDBACK -------- */
+.feedback-card {
+    background: white;
+    border: 1px solid #E4D8FA;
+    border-left: 5px solid #8054D6;
+    border-radius: 13px;
+    padding: 22px;
+    line-height: 1.8;
+}
+
+/* -------- FOOTER -------- */
+.footer {
+    text-align: center;
+    color: #968DA4;
+    font-size: 12px;
+    padding: 15px;
+}
+
+/* -------- PROGRESS -------- */
+.stProgress > div > div > div {
+    background: #8054D6;
+}
